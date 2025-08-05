@@ -1,0 +1,339 @@
+/* Custom styles moved from inline */
+
+body,
+h1, h2, h3, h4, h5, h6, p, a {
+    font-family: 'Urbanist', sans-serif !important;
+}
+
+.btn-hero {
+    background-color: #114e1a;
+    border-color: #ffffff;
+    color: #fff;
+}
+
+/* This is the initial state for arrow wrappers and arrows. JS handles the animation. */
+.down-arrows-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.down-arrows-wrapper .down-arrow {
+     transition: all 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Different transition for subsequent arrow sections */
+#down-arrows-wrapper-1,
+#down-arrows-wrapper-2,
+#down-arrows-wrapper-3 {
+    transition: opacity 0.7s;
+}
+
+#down-arrows-wrapper-1 .down-arrow,
+#down-arrows-wrapper-2 .down-arrow,
+#down-arrows-wrapper-3 .down-arrow {
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service-icon-bg {
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.service-icon-qr {
+    background-image: url(../images/qr_re.png);
+}
+
+.service-icon-wp {
+    background-image: url(../images/wp.png);
+}
+
+.service-icon-payment {
+    background-image: url(../images/odeme.png);
+}
+
+.pricing-image-custom {
+    max-width: 500px;
+}
+
+.pricing-text-container {
+    max-width: 450px;
+    width: 100%;
+}
+
+.p-large-text {
+    font-size: 1.1rem;
+}
+
+#form-warning {
+    display: none; /* JS toggles this between 'block' and 'none' */
+    color: #fff;
+    background: #d9534f;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 0.95rem;
+    text-align: center;
+    margin-bottom: 12px;
+    max-width: 260px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#send-button {
+    background-color: #B3C31D !important;
+    border-color: #B3C31D !important;
+    color: #183b56 !important;
+}
+
+#send-button:hover {
+    background-color: #a2b21a !important;
+    border-color: #a2b21a !important;
+    color: #183b56 !important;
+}
+
+.map-iframe {
+    border: 0;
+}
+
+.rounded-image {
+  border-radius: 16px !important;
+  transition: transform 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+.rounded-image:hover {
+  transform: scale(1.06);
+}
+
+.hero-left-up {
+  margin-top: -135px;
+}
+
+.hero-right-up {
+  margin-top: -85px;
+}
+
+.hero-btn-right {
+  margin-left: 0.5px;
+  transition: margin 0.3s cubic-bezier(0.4,0,0.2,1), transform 0.3s cubic-bezier(0.4,0,0.2,1), box-shadow 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+.hero-btn-right:hover {
+  transform: scale(1.06);
+  box-shadow: 0 4px 16px rgba(0, 118, 163, 0.15);
+}
+
+.service-icon {
+  height: 90px;
+  width: 90px;
+  display: inline-block;
+}
+
+.pricing-image {
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+.pricing-image:hover {
+  transform: scale(1.08);
+}
+
+.custom-drop-shadow {
+  box-shadow: 0 12px 32px 0 rgba(24,59,86,0.25) !important;
+}
+
+.section-separator {
+  width: 80px;
+  height: 4px;
+  margin: 48px auto 0 auto;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #0076a3 0%, #8BB211 100%);
+  opacity: 0.7;
+}
+
+/* Mobile responsive fixes for home section */
+@media (max-width: 991.98px) {
+  .smallphone-image {
+    margin-top: 5rem; /* Add space between logo and phone image on mobile */
+  }
+
+  .hero-left-up,
+  .hero-right-up {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .hero-left-up {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 6rem; /* Add space between button and image on mobile */
+  }
+
+  /* Reduce content and image sizes for mobile */
+  h1.display-5 {
+    font-size: 2.5rem;
+  }
+
+  h2.f-40 {
+    font-size: 1.75rem;
+  }
+
+  .p-large-text {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .rounded-image,
+  .pricing-image {
+    max-width: 85%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+
+  .legal-text-container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+.service-box {
+    transition: all .3s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(24, 59, 86, 0.15) !important;
+}
+
+.custom-btn-margin {
+    margin-bottom: 3rem;
+}
+
+.logo-section {
+    margin-top: 5rem;
+}
+
+.bottom-footer {
+    background-color: #fff !important;
+    padding: 30px 0 !important;
+}
+
+.bottom-footer p {
+    color: #183b56 !important;
+}
+
+@media (max-width: 991.98px) {
+    .hero-right-up {
+        margin-top: 0;
+    }
+
+    .map-iframe {
+        height: 300px;
+    }
+}
+
+/* Custom override: Update navbar dark background color to #CEE0EC */
+.navbar-custom {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.nav-sticky.navbar-custom {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Custom override: Make navbar links white when navbar is dark */
+.navbar-custom .navbar-nav .nav-link {
+  color: #fff !important;
+}
+
+/* Custom override: Make navbar links dark when navbar is sticky (scrolled) */
+.nav-sticky.navbar-custom .navbar-nav .nav-link {
+  color: #183b56 !important;
+}
+
+/* Custom override: Make navbar taller */
+.navbar-custom {
+  padding-top: 24px !important;
+  padding-bottom: 24px !important;
+}
+
+/* Custom override: When navbar is sticky, make logo height 40px */
+.nav-sticky .navbar-brand img {
+  height: 40px !important;
+}
+
+/* Smooth transition for logo height */
+.navbar-brand img {
+  transition: height 0.3s cubic-bezier(0,0,0.2,1);
+}
+
+/* Rectangle background for logo when navbar is sticky */
+.navbar-logo-rect {
+  display: inline-block;
+  transition: background 0.3s cubic-bezier(0,0,0.2,1), padding 0.3s cubic-bezier(0,0,0.2,1), border-radius 0.3s cubic-bezier(0,0,0.2,1), box-shadow 0.3s cubic-bezier(0,0,0.2,1);
+}
+.nav-sticky .navbar-logo-rect {
+  background: #D4E5EE;
+  padding: 6px 18px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Hide everything in navbar except logo when sticky */
+.nav-sticky .container-fluid > *:not(.mx-auto) {
+  display: none !important;
+}
+.nav-sticky .mx-auto {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  transform: translateY(-50%) !important;
+  transition: transform 0.3s ease !important;
+}
+
+/*# sourceMappingURL=style.min.css.map */
+
+@media (max-width: 576px) {
+    .smallphone-image {
+      margin-top: 8rem;
+    }
+}
+
+/* Modal logo container */
+.modal-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.modal-logo-bg {
+  background: rgba(17,78,26,0.85);
+  padding: 10px 28px;
+  border-radius: 32px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: inline-block;
+}
+
+.legal-text-container {
+  max-width: 1100px;
+  margin: 40px auto 0 auto;
+}
+
+.legal-text-container h1 {
+  text-align: center;
+  margin-top: 0;
+  font-size: 30px;
+}
+
+.modal-body {
+  font-family: Helvetica, Arial, sans-serif;
+} 
